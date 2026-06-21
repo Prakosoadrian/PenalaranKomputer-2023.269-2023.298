@@ -1,0 +1,138 @@
+[
+    {
+        "query_id": "Q001_ASU",
+        "query_text": "Tindak pidana perzinahan yang dilakukan oleh salah satu pihak yang sudah terikat ikatan perkawinan sah berdasarkan Pasal 284 KUHP",
+        "ground_truth_ids": [
+            "case_024",
+            "case_018",
+            "case_005"
+        ],
+        "gt_similarity_scores": [
+            0.2556,
+            0.2032,
+            0.1854
+        ],
+        "ground_truth_solution": "Terbukti Bersalah (Condemnatoir)"
+    },
+    {
+        "query_id": "Q002_ASU",
+        "query_text": "Kasus melanggar kesusilaan di muka umum dengan cara mempertontonkan diri atau eksibisionisme alat kelamin",
+        "ground_truth_ids": [
+            "case_010",
+            "case_009"
+        ],
+        "gt_similarity_scores": [
+            0.1179,
+            0.0847
+        ],
+        "ground_truth_solution": "Terbukti Bersalah (Condemnatoir)"
+    },
+    {
+        "query_id": "Q003_ASU",
+        "query_text": "Tindak pidana pencabulan terhadap anak di bawah umur yang dilakukan oleh orang terdekat atau keluarga",
+        "ground_truth_ids": [
+            "case_024",
+            "case_018",
+            "case_005"
+        ],
+        "gt_similarity_scores": [
+            0.2551,
+            0.2086,
+            0.1551
+        ],
+        "ground_truth_solution": "Terbukti Bersalah (Condemnatoir)"
+    },
+    {
+        "query_id": "Q004_ASU",
+        "query_text": "Pelanggaran UU ITE terkait dengan sengaja mendistribusikan atau mentransmisikan konten elektronik yang memiliki muatan melanggar kesusilaan",
+        "ground_truth_ids": [
+            "case_016"
+        ],
+        "gt_similarity_scores": [
+            0.0591
+        ],
+        "ground_truth_solution": "Terbukti Bersalah (Condemnatoir)"
+    },
+    {
+        "query_id": "Q005_ASU",
+        "query_text": "Kasus tindak pidana kekerasan seksual fisik yang dilakukan dengan paksaan, ancaman kekerasan, atau penyalahgunaan kedudukan",
+        "ground_truth_ids": [
+            "case_024",
+            "case_018",
+            "case_005"
+        ],
+        "gt_similarity_scores": [
+            0.2334,
+            0.1413,
+            0.1323
+        ],
+        "ground_truth_solution": "Terbukti Bersalah (Condemnatoir)"
+    },
+    {
+        "query_id": "Q006_ASU",
+        "query_text": "Memproduksi, membuat, memperbanyak, atau menyebarluaskan materi pornografi sesuai Undang-Undang Pornografi",
+        "ground_truth_ids": [],
+        "gt_similarity_scores": [],
+        "ground_truth_solution": "Lain-lain (Perlu Cek Manual)"
+    },
+    {
+        "query_id": "Q007_ASU",
+        "query_text": "Tindak pidana pelecehan seksual secara non-fisik, verbal, atau perbuatan cabul yang merendahkan martabat seseorang",
+        "ground_truth_ids": [
+            "case_024",
+            "case_018",
+            "case_005"
+        ],
+        "gt_similarity_scores": [
+            0.2453,
+            0.172,
+            0.1225
+        ],
+        "ground_truth_solution": "Terbukti Bersalah (Condemnatoir)"
+    },
+    {
+        "query_id": "Q008_ASU",
+        "query_text": "Tindak pidana asusila yang bermula dari bujuk rayu, janji palsu, atau tipu muslihat untuk melakukan persetubuhan di luar nikah",
+        "ground_truth_ids": [
+            "case_024",
+            "case_018",
+            "case_005"
+        ],
+        "gt_similarity_scores": [
+            0.2299,
+            0.1878,
+            0.1758
+        ],
+        "ground_truth_solution": "Terbukti Bersalah (Condemnatoir)"
+    },
+    {
+        "query_id": "Q009_ASU",
+        "query_text": "Kasus tindak pidana perdagangan orang (TPPO) atau muncikari yang memfasilitasi pelacuran dan prostitusi secara daring (online)",
+        "ground_truth_ids": [
+            "case_024",
+            "case_018",
+            "case_005"
+        ],
+        "gt_similarity_scores": [
+            0.2524,
+            0.226,
+            0.1681
+        ],
+        "ground_truth_solution": "Terbukti Bersalah (Condemnatoir)"
+    },
+    {
+        "query_id": "Q010_ASU",
+        "query_text": "Tindak pidana pemerkosaan atau persetubuhan paksa terhadap perempuan yang mengakibatkan trauma atau kehamilan (Pasal 285 KUHP)",
+        "ground_truth_ids": [
+            "case_024",
+            "case_018",
+            "case_005"
+        ],
+        "gt_similarity_scores": [
+            0.2636,
+            0.198,
+            0.1836
+        ],
+        "ground_truth_solution": "Terbukti Bersalah (Condemnatoir)"
+    }
+]

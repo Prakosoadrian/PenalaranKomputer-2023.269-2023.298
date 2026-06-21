@@ -1,0 +1,221 @@
+2026-06-21 08:18:34 [INFO] ============================================================
+2026-06-21 08:18:34 [INFO] TAHAP 1: Membangun Case Base dari PDF Manual — MULAI
+2026-06-21 08:18:34 [INFO] ============================================================
+2026-06-21 08:18:34 [INFO] Folder PDF  : ..\PDFs_Putusan
+2026-06-21 08:18:34 [INFO] Output teks : ..\data/raw
+2026-06-21 08:18:34 [INFO] Output CSV  : ..\Scraper_CSVs
+2026-06-21 08:18:34 [INFO] [1/30] Memproses: putusan_1004_pid_2024_pt_sby_20260615174232.pdf
+2026-06-21 08:18:35 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:18:35 [INFO]   ✅ Teks disimpan ke: case_001_putusan_1004_pid_2024_pt_sby_20260615174.txt
+2026-06-21 08:18:35 [INFO] [2/30] Memproses: putusan_1302_pid_2025_pt_sby_20260615171257.pdf
+2026-06-21 08:18:36 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:18:36 [INFO]   ✅ Teks disimpan ke: case_002_putusan_1302_pid_2025_pt_sby_20260615171.txt
+2026-06-21 08:18:36 [INFO] [3/30] Memproses: putusan_1415_pid_2024_pt_sby_20260615174447.pdf
+2026-06-21 08:18:37 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:18:37 [INFO]   ✅ Teks disimpan ke: case_003_putusan_1415_pid_2024_pt_sby_20260615174.txt
+2026-06-21 08:18:37 [INFO] [4/30] Memproses: putusan_1483_pid_2025_pt_sby_20260615171349.pdf
+2026-06-21 08:18:38 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:18:38 [INFO]   ✅ Teks disimpan ke: case_004_putusan_1483_pid_2025_pt_sby_20260615171.txt
+2026-06-21 08:18:38 [INFO] [5/30] Memproses: putusan_1532_pid_2024_pt_sby_20260615174659.pdf
+2026-06-21 08:18:39 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:18:39 [INFO]   ✅ Teks disimpan ke: case_005_putusan_1532_pid_2024_pt_sby_20260615174.txt
+2026-06-21 08:18:39 [INFO] [6/30] Memproses: putusan_1552_pid_2025_pt_sby_20260615171405.pdf
+2026-06-21 08:18:40 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:18:40 [INFO]   ✅ Teks disimpan ke: case_006_putusan_1552_pid_2025_pt_sby_20260615171.txt
+2026-06-21 08:18:40 [INFO] [7/30] Memproses: putusan_1596_pid_2025_pt_sby_20260615170829 (1).pdf
+2026-06-21 08:18:41 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:18:41 [INFO]   ✅ Teks disimpan ke: case_007_putusan_1596_pid_2025_pt_sby_20260615170.txt
+2026-06-21 08:18:41 [INFO] [8/30] Memproses: putusan_1667_pid_2025_pt_sby_20260615170834.pdf
+2026-06-21 08:18:42 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:18:42 [INFO]   ✅ Teks disimpan ke: case_008_putusan_1667_pid_2025_pt_sby_20260615170.txt
+2026-06-21 08:18:42 [INFO] [9/30] Memproses: putusan_171_pid_2025_pt_sby_20260615172729.pdf
+2026-06-21 08:18:43 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:18:43 [INFO]   ✅ Teks disimpan ke: case_009_putusan_171_pid_2025_pt_sby_202606151727.txt
+2026-06-21 08:18:43 [INFO] [10/30] Memproses: putusan_172_pid_2025_pt_sby_20260615172809.pdf
+2026-06-21 08:18:44 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:18:44 [INFO]   ✅ Teks disimpan ke: case_010_putusan_172_pid_2025_pt_sby_202606151728.txt
+2026-06-21 08:18:44 [INFO] [11/30] Memproses: putusan_1815_pid_2025_pt_sby_20260615170853.pdf
+2026-06-21 08:18:45 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:18:45 [INFO]   ✅ Teks disimpan ke: case_011_putusan_1815_pid_2025_pt_sby_20260615170.txt
+2026-06-21 08:18:45 [INFO] [12/30] Memproses: putusan_1922_pid_2025_pt_sby_20260615170910.pdf
+2026-06-21 08:18:47 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:18:47 [INFO]   ✅ Teks disimpan ke: case_012_putusan_1922_pid_2025_pt_sby_20260615170.txt
+2026-06-21 08:18:47 [INFO] [13/30] Memproses: putusan_2064_pid_2025_pt_sby_20260615171848.pdf
+2026-06-21 08:18:48 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:18:48 [INFO]   ✅ Teks disimpan ke: case_013_putusan_2064_pid_2025_pt_sby_20260615171.txt
+2026-06-21 08:18:48 [INFO] [14/30] Memproses: putusan_212_pid.b_2023_pn_mlg_20260615161739.pdf
+2026-06-21 08:18:52 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:18:52 [INFO]   ✅ Teks disimpan ke: case_014_putusan_212_pid.b_2023_pn_mlg_2026061516.txt
+2026-06-21 08:18:52 [INFO] [15/30] Memproses: putusan_213_pid.b_2023_pn_mlg_20260615161408.pdf
+2026-06-21 08:18:56 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:18:56 [INFO]   ✅ Teks disimpan ke: case_015_putusan_213_pid.b_2023_pn_mlg_2026061516.txt
+2026-06-21 08:18:56 [INFO] [16/30] Memproses: putusan_254_pid.b_2022_pn_mlg_20260615161650.pdf
+2026-06-21 08:18:59 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:18:59 [INFO]   ✅ Teks disimpan ke: case_016_putusan_254_pid.b_2022_pn_mlg_2026061516.txt
+2026-06-21 08:18:59 [INFO] [17/30] Memproses: putusan_284_pid.b_2024_pn_mlg_20260615160735.pdf
+2026-06-21 08:19:00 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:19:00 [INFO]   ✅ Teks disimpan ke: case_017_putusan_284_pid.b_2024_pn_mlg_2026061516.txt
+2026-06-21 08:19:00 [INFO] [18/30] Memproses: putusan_332_pid_2025_pt_sby_20260615173009.pdf
+2026-06-21 08:19:01 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:19:01 [INFO]   ✅ Teks disimpan ke: case_018_putusan_332_pid_2025_pt_sby_202606151730.txt
+2026-06-21 08:19:01 [INFO] [19/30] Memproses: putusan_35_pid_2026_pt_sby_20260615015023.pdf
+2026-06-21 08:19:03 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:19:03 [INFO]   ✅ Teks disimpan ke: case_019_putusan_35_pid_2026_pt_sby_2026061501502.txt
+2026-06-21 08:19:03 [INFO] [20/30] Memproses: putusan_385_pid_2026_pt_sby_20260615170711.pdf
+2026-06-21 08:19:04 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:19:04 [INFO]   ✅ Teks disimpan ke: case_020_putusan_385_pid_2026_pt_sby_202606151707.txt
+2026-06-21 08:19:04 [INFO] [21/30] Memproses: putusan_420_pid.b_2024_pn_mlg_20260615160959.pdf
+2026-06-21 08:19:06 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:19:07 [INFO]   ✅ Teks disimpan ke: case_021_putusan_420_pid.b_2024_pn_mlg_2026061516.txt
+2026-06-21 08:19:07 [INFO] [22/30] Memproses: putusan_489_pid_2025_pt_sby_20260615171032.pdf
+2026-06-21 08:19:07 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:19:07 [INFO]   ✅ Teks disimpan ke: case_022_putusan_489_pid_2025_pt_sby_202606151710.txt
+2026-06-21 08:19:07 [INFO] [23/30] Memproses: putusan_541_pid.b_2022_pn_mlg_20260615161620.pdf
+2026-06-21 08:19:09 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:19:09 [INFO]   ✅ Teks disimpan ke: case_023_putusan_541_pid.b_2022_pn_mlg_2026061516.txt
+2026-06-21 08:19:09 [INFO] [24/30] Memproses: putusan_644_pid.sus_2026_pt_sby_20260615170241.pdf
+2026-06-21 08:19:10 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:19:10 [INFO]   ✅ Teks disimpan ke: case_024_putusan_644_pid.sus_2026_pt_sby_20260615.txt
+2026-06-21 08:19:10 [INFO] [25/30] Memproses: putusan_651_pid.b_2020_pn_mlg_20260615165746.pdf
+2026-06-21 08:19:13 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:19:13 [INFO]   ✅ Teks disimpan ke: case_025_putusan_651_pid.b_2020_pn_mlg_2026061516.txt
+2026-06-21 08:19:13 [INFO] [26/30] Memproses: putusan_709_pid_2025_pt_sby_20260615171151.pdf
+2026-06-21 08:19:14 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:19:14 [INFO]   ✅ Teks disimpan ke: case_026_putusan_709_pid_2025_pt_sby_202606151711.txt
+2026-06-21 08:19:14 [INFO] [27/30] Memproses: putusan_710_pid_2025_pt_sby_20260615171224.pdf
+2026-06-21 08:19:14 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:19:15 [INFO]   ✅ Teks disimpan ke: case_027_putusan_710_pid_2025_pt_sby_202606151712.txt
+2026-06-21 08:19:15 [INFO] [28/30] Memproses: putusan_878_pid_2024_pt_sby_20260615174949.pdf
+2026-06-21 08:19:15 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:19:15 [INFO]   ✅ Teks disimpan ke: case_028_putusan_878_pid_2024_pt_sby_202606151749.txt
+2026-06-21 08:19:15 [INFO] [29/30] Memproses: putusan_953_pid_2024_pt_sby_20260615175018.pdf
+2026-06-21 08:19:17 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:19:17 [INFO]   ✅ Teks disimpan ke: case_029_putusan_953_pid_2024_pt_sby_202606151750.txt
+2026-06-21 08:19:17 [INFO] [30/30] Memproses: putusan_994_pid_2024_pt_sby_20260615174306.pdf
+2026-06-21 08:19:18 [INFO] Performed MA decision text cleaning.
+2026-06-21 08:19:18 [INFO]   ✅ Teks disimpan ke: case_030_putusan_994_pid_2024_pt_sby_202606151743.txt
+2026-06-21 08:19:18 [INFO] CSV disimpan: ..\Scraper_CSVs\putusan_ma_Pajak_2026-06-21.csv. Total dokumen: 30
+2026-06-21 08:19:18 [INFO] TAHAP 1: Membangun Case Base dari PDF Manual — SELESAI
+2026-06-21 08:54:58 [INFO] ============================================================
+2026-06-21 08:54:58 [INFO] TAHAP 2: Case Representation — MULAI
+2026-06-21 08:54:58 [INFO] ============================================================
+2026-06-21 08:54:58 [INFO] [Tahap 2.1] Loading Data dari CSV dan raw text files...
+2026-06-21 08:54:58 [INFO] [Tahap 2.1] Loaded 30 records dari CSV.
+2026-06-21 08:54:58 [INFO] [Tahap 2.1] Full text loaded ke DataFrame untuk 30 kasus.
+2026-06-21 08:54:58 [INFO] [Tahap 2.2] Extracting/Refining Metadata & Text Features...
+2026-06-21 08:54:58 [INFO] [Tahap 2.2] Processing case_id: case_001
+2026-06-21 08:54:58 [INFO] [Tahap 2.2] Processing case_id: case_002
+2026-06-21 08:54:59 [INFO] [Tahap 2.2] Processing case_id: case_003
+2026-06-21 08:54:59 [INFO] [Tahap 2.2] Processing case_id: case_004
+2026-06-21 08:55:00 [INFO] [Tahap 2.2] Processing case_id: case_005
+2026-06-21 08:55:00 [INFO] [Tahap 2.2] Processing case_id: case_006
+2026-06-21 08:55:00 [INFO] [Tahap 2.2] Processing case_id: case_007
+2026-06-21 08:55:01 [INFO] [Tahap 2.2] Processing case_id: case_008
+2026-06-21 08:55:01 [INFO] [Tahap 2.2] Processing case_id: case_009
+2026-06-21 08:55:01 [INFO] [Tahap 2.2] Processing case_id: case_010
+2026-06-21 08:55:01 [INFO] [Tahap 2.2] Processing case_id: case_011
+2026-06-21 08:55:01 [INFO] [Tahap 2.2] Processing case_id: case_012
+2026-06-21 08:55:04 [INFO] [Tahap 2.2] Processing case_id: case_013
+2026-06-21 08:55:05 [INFO] [Tahap 2.2] Processing case_id: case_014
+2026-06-21 08:57:22 [INFO] [Tahap 2.2] Processing case_id: case_015
+2026-06-21 09:01:00 [INFO] [Tahap 2.2] Processing case_id: case_016
+2026-06-21 09:01:32 [INFO] [Tahap 2.2] Processing case_id: case_017
+2026-06-21 09:01:36 [INFO] [Tahap 2.2] Processing case_id: case_018
+2026-06-21 09:01:36 [INFO] [Tahap 2.2] Processing case_id: case_019
+2026-06-21 09:01:39 [INFO] [Tahap 2.2] Processing case_id: case_020
+2026-06-21 09:01:39 [INFO] [Tahap 2.2] Processing case_id: case_021
+2026-06-21 09:01:39 [INFO] [Tahap 2.2] Processing case_id: case_022
+2026-06-21 09:01:39 [INFO] [Tahap 2.2] Processing case_id: case_023
+2026-06-21 09:01:41 [INFO] [Tahap 2.2] Processing case_id: case_024
+2026-06-21 09:01:44 [INFO] [Tahap 2.2] Processing case_id: case_025
+2026-06-21 09:01:48 [INFO] [Tahap 2.2] Processing case_id: case_026
+2026-06-21 09:01:49 [INFO] [Tahap 2.2] Processing case_id: case_027
+2026-06-21 09:01:49 [INFO] [Tahap 2.2] Processing case_id: case_028
+2026-06-21 09:01:49 [INFO] [Tahap 2.2] Processing case_id: case_029
+2026-06-21 09:01:50 [INFO] [Tahap 2.2] Processing case_id: case_030
+2026-06-21 09:01:50 [INFO] [Tahap 2.3] Performing Feature Engineering (word counts, BoW, QA-pairs)...
+2026-06-21 09:01:51 [INFO] [Tahap 2.3] Word counts berhasil dihitung.
+2026-06-21 09:01:51 [INFO] [Tahap 2.4] Preparing and Saving Processed Data...
+2026-06-21 09:01:51 [INFO] [Tahap 2.3.5] Membuat kolom amar_kategori...
+2026-06-21 09:01:51 [INFO] [Tahap 2.4] Processed CSV disimpan ke: ..\data/processed\cases_processed.csv
+2026-06-21 09:01:51 [INFO] [Tahap 2.4] Processed JSON disimpan ke: ..\data/processed\cases_processed.json
+2026-06-21 09:09:11 [INFO] ============================================================
+2026-06-21 09:09:11 [INFO] TAHAP 2: Case Representation — MULAI
+2026-06-21 09:09:11 [INFO] ============================================================
+2026-06-21 09:09:11 [INFO] [Tahap 2.1] Loading Data dari CSV dan raw text files...
+2026-06-21 09:09:11 [INFO] [Tahap 2.1] Loaded 30 records dari CSV.
+2026-06-21 09:09:11 [INFO] [Tahap 2.1] Full text loaded ke DataFrame untuk 30 kasus.
+2026-06-21 09:09:11 [INFO] [Tahap 2.2] Extracting/Refining Metadata & Text Features...
+2026-06-21 09:09:11 [INFO] [Tahap 2.2] Processing case_id: case_001
+2026-06-21 09:09:11 [INFO] [Tahap 2.2] Processing case_id: case_002
+2026-06-21 09:09:12 [INFO] [Tahap 2.2] Processing case_id: case_003
+2026-06-21 09:09:12 [INFO] [Tahap 2.2] Processing case_id: case_004
+2026-06-21 09:09:13 [INFO] [Tahap 2.2] Processing case_id: case_005
+2026-06-21 09:09:13 [INFO] [Tahap 2.2] Processing case_id: case_006
+2026-06-21 09:09:13 [INFO] [Tahap 2.2] Processing case_id: case_007
+2026-06-21 09:09:14 [INFO] [Tahap 2.2] Processing case_id: case_008
+2026-06-21 09:09:14 [INFO] [Tahap 2.2] Processing case_id: case_009
+2026-06-21 09:09:14 [INFO] [Tahap 2.2] Processing case_id: case_010
+2026-06-21 09:09:14 [INFO] [Tahap 2.2] Processing case_id: case_011
+2026-06-21 09:09:14 [INFO] [Tahap 2.2] Processing case_id: case_012
+2026-06-21 09:09:17 [INFO] [Tahap 2.2] Processing case_id: case_013
+2026-06-21 09:09:18 [INFO] [Tahap 2.2] Processing case_id: case_014
+2026-06-21 09:10:46 [INFO] [Tahap 2.2] Processing case_id: case_015
+2026-06-21 09:12:20 [INFO] [Tahap 2.2] Processing case_id: case_016
+2026-06-21 09:12:34 [INFO] [Tahap 2.2] Processing case_id: case_017
+2026-06-21 09:12:36 [INFO] [Tahap 2.2] Processing case_id: case_018
+2026-06-21 09:12:36 [INFO] [Tahap 2.2] Processing case_id: case_019
+2026-06-21 09:12:37 [INFO] [Tahap 2.2] Processing case_id: case_020
+2026-06-21 09:12:37 [INFO] [Tahap 2.2] Processing case_id: case_021
+2026-06-21 09:12:37 [INFO] [Tahap 2.2] Processing case_id: case_022
+2026-06-21 09:12:37 [INFO] [Tahap 2.2] Processing case_id: case_023
+2026-06-21 09:12:38 [INFO] [Tahap 2.2] Processing case_id: case_024
+2026-06-21 09:12:39 [INFO] [Tahap 2.2] Processing case_id: case_025
+2026-06-21 09:12:41 [INFO] [Tahap 2.2] Processing case_id: case_026
+2026-06-21 09:12:41 [INFO] [Tahap 2.2] Processing case_id: case_027
+2026-06-21 09:12:41 [INFO] [Tahap 2.2] Processing case_id: case_028
+2026-06-21 09:12:41 [INFO] [Tahap 2.2] Processing case_id: case_029
+2026-06-21 09:12:42 [INFO] [Tahap 2.2] Processing case_id: case_030
+2026-06-21 09:12:42 [INFO] [Tahap 2.3] Performing Feature Engineering (word counts, BoW, QA-pairs)...
+2026-06-21 09:12:43 [INFO] [Tahap 2.3] Word counts berhasil dihitung.
+2026-06-21 09:12:43 [INFO] [Tahap 2.4] Preparing and Saving Processed Data...
+2026-06-21 09:12:43 [INFO] [Tahap 2.3.5] Membuat kolom amar_kategori...
+2026-06-21 09:12:43 [INFO] [Tahap 2.4] Processed CSV disimpan ke: ..\data/processed\cases_processed.csv
+2026-06-21 09:12:43 [INFO] [Tahap 2.4] Processed JSON disimpan ke: ..\data/processed\cases_processed.json
+2026-06-21 09:12:43 [INFO] [Tahap 2.4] Processed XLSX disimpan ke: ..\data/processed\cases_processed.xlsx
+2026-06-21 09:12:43 [INFO] [Tahap 2] Shape final DataFrame: (30, 25)
+2026-06-21 09:12:43 [INFO] TAHAP 2: Case Representation — SELESAI
+2026-06-21 09:28:12 [INFO] ============================================================
+2026-06-21 09:28:12 [INFO] TAHAP 3: Case Retrieval — MULAI
+2026-06-21 09:28:12 [INFO] ============================================================
+2026-06-21 09:28:12 [INFO] [Tahap 3.1] Fitting TF-IDF dan BERT vector models...
+2026-06-21 09:28:22 [INFO] [Tahap 3.1] TF-IDF shape: (30, 587)
+2026-06-21 09:28:22 [INFO] [Tahap 3.1] BERT embeddings shape: (30, 768)
+2026-06-21 09:28:22 [INFO] [Tahap 3.2] Splitting Data Train/Test 80:20...
+2026-06-21 09:28:22 [INFO] [Tahap 3.2] Train: 24 kasus, Test: 6 kasus
+2026-06-21 09:28:22 [INFO] [Tahap 3.3] Training SVM & Naive Bayes pada TF-IDF...
+2026-06-21 09:28:22 [INFO] [Tahap 3.3] SVM & Naive Bayes training selesai.
+2026-06-21 09:28:22 [INFO] [Tahap 3.4] Membuat dan menyimpan queries.json...
+2026-06-21 09:28:22 [INFO] [Tahap 3.4] queries.json disimpan: ..\data/eval\queries.json
+2026-06-21 09:28:23 [INFO] TAHAP 3: Case Retrieval — SELESAI
+2026-06-21 09:36:14 [INFO] ============================================================
+2026-06-21 09:36:14 [INFO] TAHAP 4: Solution Reuse — MULAI
+2026-06-21 09:36:14 [INFO] ============================================================
+2026-06-21 09:36:14 [INFO] [Tahap 4] Loading data dan models...
+2026-06-21 09:36:14 [INFO] [Tahap 4] Loaded processed data: (30, 25)
+2026-06-21 09:36:14 [INFO] [Tahap 4] TF-IDF fitting complete. Shape: (30, 637)
+2026-06-21 09:36:30 [INFO] [Tahap 4] BERT embeddings complete. Shape: (30, 768)
+2026-06-21 09:36:30 [INFO] [Tahap 4] Menjalankan prediction demo...
+2026-06-21 09:36:30 [INFO] [Tahap 4] Predictions disimpan ke: ..\data/results\predictions.csv
+2026-06-21 09:36:30 [INFO] TAHAP 4: Solution Reuse — SELESAI
+2026-06-21 09:40:59 [INFO] ============================================================
+2026-06-21 09:40:59 [INFO] TAHAP 5: Model Evaluation — MULAI
+2026-06-21 09:40:59 [INFO] ============================================================
+2026-06-21 09:40:59 [INFO] [Tahap 5] Loading data untuk evaluasi...
+2026-06-21 09:40:59 [INFO] [Tahap 5] Semua data evaluasi berhasil dimuat.
+2026-06-21 09:40:59 [INFO] [Tahap 5.a] Evaluating Retrieval Performance...
+2026-06-21 09:40:59 [INFO] [Tahap 5.a] Per-query retrieval metrics disimpan: ..\data/eval\retrieval_metrics_per_query.csv
+2026-06-21 09:40:59 [INFO] [Tahap 5.a] Average retrieval metrics disimpan: ..\data/eval\retrieval_metrics.csv
+2026-06-21 09:40:59 [INFO] [Tahap 5.b] Evaluating Prediction Performance...
+2026-06-21 09:40:59 [INFO] [Tahap 5.b] Prediction metrics disimpan: ..\data/eval\prediction_metrics.csv
+2026-06-21 09:41:00 [INFO] TAHAP 5: Model Evaluation — SELESAI

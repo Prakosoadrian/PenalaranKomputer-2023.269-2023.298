@@ -1,0 +1,11 @@
+query_id,query_text_preview,retrieval_method,prediction_algorithm,predicted_solution,top_5_case_ids
+Q001_ASU,Tindak pidana perzinahan yang dilakukan oleh salah satu pihak yang sudah terikat ikatan perkawinan s...,tfidf,majority_vote,Lain-lain (Perlu Cek Manual),"case_024, case_018, case_005, case_021, case_019"
+Q001_ASU,Tindak pidana perzinahan yang dilakukan oleh salah satu pihak yang sudah terikat ikatan perkawinan s...,tfidf,weighted_similarity,Lain-lain (Perlu Cek Manual),"case_024, case_018, case_005, case_021, case_019"
+Q002_ASU,Kasus melanggar kesusilaan di muka umum dengan cara mempertontonkan diri atau eksibisionisme alat ke...,tfidf,majority_vote,Terbukti Bersalah (Condemnatoir),"case_010, case_009, case_002, case_001, case_030"
+Q002_ASU,Kasus melanggar kesusilaan di muka umum dengan cara mempertontonkan diri atau eksibisionisme alat ke...,tfidf,weighted_similarity,Terbukti Bersalah (Condemnatoir),"case_010, case_009, case_002, case_001, case_030"
+Q003_ASU,Tindak pidana pencabulan terhadap anak di bawah umur yang dilakukan oleh orang terdekat atau keluarg...,tfidf,majority_vote,Terbukti Bersalah (Condemnatoir),"case_018, case_024, case_005, case_017, case_019"
+Q003_ASU,Tindak pidana pencabulan terhadap anak di bawah umur yang dilakukan oleh orang terdekat atau keluarg...,tfidf,weighted_similarity,Lain-lain (Perlu Cek Manual),"case_018, case_024, case_005, case_017, case_019"
+Q004_ASU,Pelanggaran UU ITE terkait dengan sengaja mendistribusikan atau mentransmisikan konten elektronik ya...,tfidf,majority_vote,Terbukti Bersalah (Condemnatoir),"case_016, case_021, case_002, case_001, case_010"
+Q004_ASU,Pelanggaran UU ITE terkait dengan sengaja mendistribusikan atau mentransmisikan konten elektronik ya...,tfidf,weighted_similarity,Terbukti Bersalah (Condemnatoir),"case_016, case_021, case_002, case_001, case_010"
+Q005_ASU,"Kasus tindak pidana kekerasan seksual fisik yang dilakukan dengan paksaan, ancaman kekerasan, atau p...",tfidf,majority_vote,Lain-lain (Perlu Cek Manual),"case_024, case_018, case_005, case_001, case_021"
+Q005_ASU,"Kasus tindak pidana kekerasan seksual fisik yang dilakukan dengan paksaan, ancaman kekerasan, atau p...",tfidf,weighted_similarity,Lain-lain (Perlu Cek Manual),"case_024, case_018, case_005, case_001, case_021"

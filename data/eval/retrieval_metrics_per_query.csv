@@ -1,0 +1,11 @@
+query_id,retrieval_method,prediction_algorithm_context,precision_at_5,recall_at_5,f1_score_at_5
+Q001_ASU,tfidf,majority_vote,0.6,1.0,0.7499999999999999
+Q001_ASU,tfidf,weighted_similarity,0.6,1.0,0.7499999999999999
+Q002_ASU,tfidf,majority_vote,0.4,1.0,0.5714285714285715
+Q002_ASU,tfidf,weighted_similarity,0.4,1.0,0.5714285714285715
+Q003_ASU,tfidf,majority_vote,0.6,1.0,0.7499999999999999
+Q003_ASU,tfidf,weighted_similarity,0.6,1.0,0.7499999999999999
+Q004_ASU,tfidf,majority_vote,0.2,1.0,0.33333333333333337
+Q004_ASU,tfidf,weighted_similarity,0.2,1.0,0.33333333333333337
+Q005_ASU,tfidf,majority_vote,0.6,1.0,0.7499999999999999
+Q005_ASU,tfidf,weighted_similarity,0.6,1.0,0.7499999999999999
